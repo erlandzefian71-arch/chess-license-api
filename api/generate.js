@@ -19,7 +19,7 @@ export default function handler(req, res) {
 
     const token = jwt.sign(
         { name: name }, 
-        "SERVER_SECRET_KEY_LO", // Rahasia server, jangan diubah sembarangan
+        "HANIF123", // Rahasia server, jangan diubah sembarangan
         { expiresIn: `${days}d` }
     );
 
